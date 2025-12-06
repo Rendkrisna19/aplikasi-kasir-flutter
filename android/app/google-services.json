@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620221246730",
+    "project_id": "pos-app-4b516",
+    "storage_bucket": "pos-app-4b516.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620221246730:android:74784741b30624fd6c9ef3",
+        "android_client_info": {
+          "package_name": "com.example.pos_cafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQgPJuwXohiRqsa3z-CcWQOnAZoHd8h6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
